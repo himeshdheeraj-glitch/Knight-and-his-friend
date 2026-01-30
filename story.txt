@@ -55,4 +55,10 @@ THE ENDING: The Final Choice
 
     Main King: "8 survivors. A high price, but a necessary one. Sir Kaelen, clean your blade. We have work to do."
 
+    After this dialogue,kaelen will be given two options,option 1: lift up the ellias body and leave the plcae,option 2: kill the king for not having gratitude and not having honour.
+
+    option1 effects-->
     The Exit: Kaelen says nothing. He picks up Elias’s body. He walks past the King, out of the broken doors of Pureri, and leaves his famous blade in the dirt.
+
+    option2 effects-->
+    kaelen will kill the king when the king sat on his throne,and will rule pureri
